@@ -186,7 +186,9 @@
     "type": "WVazpo3q8PoTkvFiJWjh",
     "video": "QyxwXtdyueWIpVavSstc",
     "videoImage": "BvYel9KAh_CVFpiGOjNZ",
-    "videoImageContainer": "VdZjVu7Xnm4fqdNJYEEH"
+    "videoImageContainer": "VdZjVu7Xnm4fqdNJYEEH",
+    "tagLabel": "UN6yzLaJHL4hNc6W9kv7",
+    "tagBadges": "TD747Ie9tRdcuXSJ0qyJ"
   },
   "cardCarousel": {
     "chevronsClassName": "aNXfyR3H0ehL6kExbUJk",
@@ -213,11 +215,29 @@
     "chevrons": "HYq4hvjpxtXjKgg1i7s2",
     "chevronsClassName": "sSgvU6ca024pp1EOyVjq",
     "container": "tPfod6L1Bt5VzxPtQjsx",
+    "controlButton": "gDqORSCbwbcSWQcVpGi_",
     "controls": "X9dD8JF0R0KnCCmxoH9x",
+    "linearGradient": "sxqYMLW1SHzws64Rf6MA",
     "mask": "JtEPqEufSqfBOjndSAmQ",
+    "nextButton": "ZdLQFYsKvA3HcrDOSMyp",
+    "previousButton": "YqKo0YUWuPM5vVZjPCVX",
+    "scrollContentStart": "SICHKGLSsZr2mcAG_WXT",
     "scroller": "hsgbsNIodlFFDEyxiL7d",
     "scrollerClassName": "QE9NsyBkHoJDBu3PUehl",
-    "verticalOverscroll": "r6gLwDpkF4gVPccmroAa"
+    "scrollerSnap": "zVcLBNWz03GAhKJ7b74H",
+    "verticalOverscroll": "r6gLwDpkF4gVPccmroAa",
+    "controlsOnHover": "Id0I7w58WQwgPqPcL4Yn",
+    "scrollContentCenter": "tWS8a2c7SmiD06vXEj3u"
+  },
+  "carouselShelf": {
+    "carousel": "fVHaNay4k_iJKcWl05yj",
+    "grid": "Ea_zq5Wt9gIiX_8VZeSr",
+    "titleWrapper": "SBdC5rd87rfMHZO3jlF_",
+    "withContentVisibility": "_0qLHzy8XrbkAdWeymt7",
+    "item": "AgeR2pcrL1KgHsSM_5CS",
+    "gridItem": "As2bdQZnoOEI59FJvenu",
+    "section": "teVsy6el85pT2L8UHZ_Z",
+    "withEncoreCards": "ldooOtcro6MAAdPJDcVd"
   },
   "cinemaAd": {
     "adHeader": "unjDtSagDKaAxuuV2kal",
@@ -282,10 +302,12 @@
     "topBarContent": "HsHBwnZ7y1oGvnZDyVaK",
     "venueName": "Os1NJ8geM2YjHnSxquN0"
   },
+  "contentListControls": {
+    "container": "zR4_nvwUvU37uEpJkX5V",
+    "withGap": "BnCN46iNbXY6rENdQd5G"
+  },
   "contextItem": {
-    "title": {
-      "subdued": "O6w3vPAu1027dnKyuFQN"
-    }
+    "subtitle": "O6w3vPAu1027dnKyuFQN"
   },
   "contextMenu": {
     "addToPlaylistSubtitle": "RoyGBsMxakz8Cj82tQ7s",
@@ -342,7 +364,10 @@
   },
   "coverArt": {
     "container": "JhOTA2pevTUzQPJ7GJG0",
-    "rounded": "TAVykUlci6nwZEM1F6xH"
+    "rounded": "TAVykUlci6nwZEM1F6xH",
+    "placeholder": "WHhQ96NalYH19nEolaqd",
+    "placeholderIcon": "nGIoPje5STZ2ud7TsVH0",
+    "image": "P11Obdzt7UzROxKiPexD"
   },
   "coverArtModal": {
     "afterOpen": "Ez_8hr6XrrgC5CiwLrei",
@@ -464,7 +489,8 @@
     "subtitle": "tllwikpcnDEAfVaRonkW",
     "subtitleLeadingWrapper": "l3eIwLlDxzdVv24Nholn",
     "subtitleText": "jDL6Z7jtAKwROG0AaW2G",
-    "titleLink": "OUyYrZKzXos8J0AL6AGZ"
+    "titleLink": "OUyYrZKzXos8J0AL6AGZ",
+    "image": "cNpdRdxeu_8YcC2a1IGr"
   },
   "entityRow": {
     "actions": "o3t85OLzfdApQaf06lUC",
@@ -485,6 +511,8 @@
   },
   "errorTag": "lfto3w36IXbqCcLmvPvB",
   "filterChips": {
+    "chip": "IsqGbocSUlsPkbyKZwYt",
+    "chipContainer": "nKvFuHBVkyIyiH5WGlhE",
     "container": "xYy0Njwl4zdZRCe9zrsQ",
     "shelf": "Uy5TsJiNi39iCvWp83Ws"
   },
@@ -506,16 +534,11 @@
     "center": "wPTWE6ubGXmX2aeVyhzW",
     "content": "GwGB43JbSV5e0q7q_6sj",
     "historyButtons": "Tpe_EXbFoHioEukq1L3y",
-    "homeButton": "pBhNW0F1QP_gN4Gq60Lr",
-    "homeButtonActive": "tJNs6e3G6zxX78DnJY6T",
+    "homeButton": "tJNs6e3G6zxX78DnJY6T",
+    "homeButtonActive": "uChkJLo7_Ku_2icpRDPR",
+    "homeButtonMargin": "pBhNW0F1QP_gN4Gq60Lr",
     "iconSpacer": "Ufj1IBaioPST9GXGQtXC",
     "logoSpacer": "jZZUhUAqjBxjeJnb4GIK",
-    "marketplaceButton": {
-      "active": "kxv3By32Og8yDEXy",
-      "base": "_Bg_zSvFrEutyacG",
-      "icon": "kUHE42xvQVzWqabl",
-      "link": "uBpmNFia37U4nzmX"
-    },
     "right": {
       "base": "OAEQ3Cu_Gp7cAN3UWjO8",
       "withGap": "vb34897sOc8rm4gVvw6a"
@@ -529,7 +552,13 @@
     },
     "searchInputContainer": "t213JqxHrzHISf_lPiup",
     "searchWrapper": "UmbvWivEpyn9EExmm6oQ",
-    "userWidget": "ws7Ot73sFktQB_mQQuAs"
+    "userWidget": "ws7Ot73sFktQB_mQQuAs",
+    "whatsNewButton": "Npb69JbiuAXEe99DB4Dc",
+    "searchShortcutKey": "bK1jhx79Ww2g7Pmyzrbk",
+    "searchPlaceholder": "CuJVJfCsjqfRa4x0iXiz",
+    "searchShortcut": "Ry65XiY6IIP6CUCAnuyd",
+    "searchClearButton": "T4XC7EzPe9E5WUdqZPqS",
+    "searchPlaceholderOverlay": "td9hpjvnBKvTP6ALkoBn"
   },
   "highlight": "pDJP7IxwSKP16PgOOBrY",
   "home": {
@@ -553,17 +582,28 @@
     "title": "KYjem0xqo6K2daymULM3",
     "uniformRowHeight": "lH0bUUxWMow1pnF8ydh5",
     "watchFeedCarouselShelf": "lJEUMTu0DPlFcCmGTrMO",
-    "withFiniteRowCount": "rAotiVhkXi7OU5yztyBK"
+    "withFiniteRowCount": "rAotiVhkXi7OU5yztyBK",
+    "resumeProgress": "zVBPmw_qNJzWctjIL5T1"
   },
   "homeFilters": {
+    "carousel": "Agox8mlgVnYQ2rY4JSIA",
     "chevronsClassName": "OhzLIpNu41ihhHDcUL3d",
+    "container": "jTuahgNncRCCfJfiJwQi",
+    "inViewSentinel": "GB_lktmNImv0IdRJ3Lio",
+    "row": "Yt3NCcQ9MNQ6msx88cPe",
+    "rowPadding": "mk7hdG9IoiHmVxvf8bl1",
     "scrollContentClassName": "skZ4mdJF4e0hK0sAJpuj",
-    "scrollerClassName": "FSNnJalsoKkHK4lLyL6d"
+    "scrollOpacity": "xCEkyVpabf3oVGmFQVej",
+    "scrollerClassName": "FSNnJalsoKkHK4lLyL6d",
+    "staticBackground": "dtglbjFWIMhmwHwayh7P"
   },
   "homeGrid": {
     "gridContainer": "IKiPTZqEz15n8iB19aAW",
     "uniformRowHeight": "iHQq4G_fxfQhZnsYZiC1",
     "withFiniteRowCount": "SHB9sOD0DOYt0pv9uCfu"
+  },
+  "homeHeader": {
+    "base": "kMaYBahSBLOnErF7DLR2"
   },
   "image": {
     "avatar": "f2TIrDP5_5woPrg6prFQ",
@@ -585,6 +625,7 @@
   },
   "leftSidebar": {
     "base": "yQCyOSVcMCen_NJKPHB6",
+    "cinemaSpacer": "Rb9ezJOaWFlKBiBnBnUV",
     "content": "u3xv0vOK9EJmOplXOrhG",
     "footer": "GOhzNfzQBU6C5gt9rBsp",
     "inner": "VRuLKilUPNI51gwWqicm",
@@ -688,7 +729,17 @@
   },
   "modal": {
     "bodyOpen": "nFSAm4dCv4owKxFjzCsA",
+    "content": {
+      "afterOpen": "s3BPY33b_2pjOuDLnTC8",
+      "base": "NBThOIdAxPhAKoWzXyWw",
+      "beforeClose": "VnsUgDVd6py_i6Oiapxf",
+      "initial": "pJZkGWAc0xXZh6ZXXdaQ"
+    },
     "overlay": {
+      "afterOpen": "SeWUIx08pcz0WNrOfwbv",
+      "base": "uKMfuVTXLzMJOlg2oPAb",
+      "beforeClose": "UgzEpPFh_TFD8Ntz3WHR",
+      "initial": "TNrWqTrrsOgKUYFY5JMa",
       "losslessConfirm": "vM9BAH81Rxe4UOwakJYv",
       "show": "DMfZt_jR2btJR9K7UlCA",
       "showMembership": "S6plN2mOsMdD2upl0Z87",
@@ -751,6 +802,14 @@
     "scrollContentClassName": "vQPJTA5asOqcDRtSA6M6",
     "scrollerClassName": "FG1DRMXaCkJkEzQZVvLZ"
   },
+  "panelContainer": {
+    "base": "ZQzSUDc81lpJjVOwgkfW",
+    "viewTransition": "O0MZSUp_yexnPKPQJupJ"
+  },
+  "panelSection": {
+    "content": "MhKjzHIBsL5xHlPsY7jI",
+    "overlay": "_2WRv1mifnDVS5BpJLDlA"
+  },
   "playbackBar": {
     "above": "q3VlwyIoRisih5r49aaw",
     "base": "cBGHFhO702FCP9WRLR3X",
@@ -807,6 +866,9 @@
     "searchBoxContainer": "ISiEIii8jqLtwIxOmdwh",
     "searchResultListContainer": "EnPIYXUHrxe4wZu_3Kto",
     "seeMore": "nq06w64xfo6v7tyj15cW",
+    "shelf": "MpJwJDj6AK8weMjQd3VW",
+    "shelfContainer": "ywPaUtL2M6BFEntLBBTR",
+    "shelfContent": "Ql9fqdzodByajrS4Eaav",
     "sponsoredPlaylistHeaderLandscape": "jaLWgcjVcSLpu_PgUIGi",
     "sponsoredPlaylistHeaderPortrait": "LYU_vlgD_l4p9sFEM_ZM",
     "subtitle": "CrjXrXlUV7EHDL7zAVRR",
@@ -877,6 +939,17 @@
     "label": "zmEfWOAtoh3pv4MdZADf",
     "separator": "i88lE9x_VWJWFHHo3tVG"
   },
+  "queue": {
+    "list": "JtreJhMGd2M7tIzNRwZM",
+    "section": "Gvk66fhrMQY_xPTVkr4S",
+    "sectionHeader": "BJqJySSzlI4DyubvVeTO",
+    "sectionTitle": "Iby5z_BZ3sH8cOLbLtuP",
+    "sections": "Lhbp7EI2UtVb3svgUmpa",
+    "header": "EcbhFDXVJzoIZmK8vGsg",
+    "tabs": "eZhkQ6wBRHcCabh50Uwh",
+    "tabList": "KmJUddgiyzFFQPsIjB4b",
+    "content": "lltw8VcF9svT35P2uOsl"
+  },
   "queueEmptyState": {
     "emptyContainer": "e3kiLvb6OELWqWuXiSSH",
     "icon": "q0DAVvWLML1bkGP88ycv",
@@ -896,9 +969,18 @@
     "deferredCollapsed": "OtWH14qKagO8aqT0HtsO",
     "expanded": "XzZrOrwzdWh13vjQSwtL",
     "fauxMainViewEnd": "ayQjLFFQzuD1_cEF7jwQ",
+    "fauxMainViewEndGrid": {
+      "bar": "Jf6kv8z09csesxPTgPP4",
+      "base": "jDC4jg5mxWRvuDFogwmw",
+      "bottomLeft": "w3XZOiAEjZgCfTHV76db",
+      "bottomRight": "pyAw1CxiGYfCnCY1Lp2M",
+      "topLeft": "el3Wz2HW94h0ctSuIfMW",
+      "topRight": "B4wFeLHvto8GPiLgySGN"
+    },
     "overlay": "tRMFUuDQM_PhKjLva9eK",
     "overlayButton": "XlmrxTfrzBFLjmHe5rnb",
     "overlayWrapper": "SW7Ebfzvld30ve5zrter",
+    "panelSlot": "bLE7pmdHAcfP2vSBDXgw",
     "peek": "xyTYq7imng71iO6y2eGQ",
     "peekContent": "qwR6HM7Bvyuy2mpEV0GL"
   },
@@ -908,18 +990,27 @@
     "labelPlaceholder": "cG1AGqWuJdHxxuSTBetw"
   },
   "scrollable": {
+    "base": "Mui6Tg7HfuOMyrl1at1i",
+    "content": "lVm1Hr9E7poW9ixcuMC5",
+    "fixedHeader": "_J9UwvtamqPEj5yboIAr",
     "overlay": "qL3G2YNAFXRYA0LQpliN"
   },
   "searchInput": {
+    "clearButton": "wNqOFUnrMv532UPgEgLM",
     "container": "yggokuwXvexOfGR0TG1g",
     "expandButton": {
       "base": "By4wE_aVhuYtLizakqDZ",
+      "container": "seMLUrHprQHyteFmiPhE",
+      "filled": "f7sVL4tAlkOjLq3gjEeN",
       "right": "qFbt12X6k8ewV1uDMmPU"
     },
     "expanded": "HXGEo17mhE3JKRr33gTR",
     "icon": "vzE1QA11hRvpSy0vMr8a",
+    "iconGlyph": "DQFXnLANJVkrr5vuFOg9",
     "icons": "O6lWIfkdVrTYW3JSTGsQ",
-    "input": "KyfxT44MoC8R8jyhXuT9"
+    "input": "KyfxT44MoC8R8jyhXuT9",
+    "inputFullWidth": "ccJ014KOXkqrVxGkce4n",
+    "optimized": "kYAPlNQF3RBDy8j5chzi"
   },
   "separator": {
     "base": "ZrkGftJ5OAeqoZdnTENo",
@@ -947,7 +1038,8 @@
     "titleWrapper": "bT_ZXhR4eZWvk6u0Q7LH",
     "topRow": "N6zGKNvfvISFJ7WBI02M",
     "withContentVisibility": "GWnDt2xRTwX5ocVfXUWC",
-    "withEncoreCards": "SDMD1F2OvL5VjGdzUW8z"
+    "withEncoreCards": "SDMD1F2OvL5VjGdzUW8z",
+    "richTitle": "AKXRAFsX_tj7m8a7vfug"
   },
   "shelfSkeleton": {
     "isLoading": "xEf0jLP_xSirdLXEkXnb",
@@ -987,8 +1079,10 @@
     "trailingOverlay": "pzmmqs_lMNAyiEsU3F8h"
   },
   "sortBox": {
-    "button": "MYWr4UY4pKAAscUXvqrB",
-    "label": "o_Wm8reibRbN0ilMjh0O"
+    "button": "tgCPZ3nLOAAKXbVLjSyK",
+    "icon": "C5c5FceZn9Iaz8gPMGau",
+    "label": "ciHlCQuNYS3VWEli6r9D",
+    "toolbarButton": "jpWuFHbQOdoWiN6atpo5"
   },
   "sponsoredRecommendationModal": {
     "afterOpen": "mH5obeuRfpqXyUBP6_Am",
@@ -1227,6 +1321,212 @@
     "scrollable": "xyKGFDsvgoKiCZaisfQ1",
     "sortBar": "XUNIWPw9CcIrma2FSBrr",
     "sortBarInner": "e2T4kII_8aSMGVgzaLJz",
-    "title": "QSyKUNrsITKi8A2InGtO"
+    "title": "QSyKUNrsITKi8A2InGtO",
+    "playButtonContainer": "Y3i0QVby7QVDsOh2l0_m",
+    "playButtonHidden": "OeAHnHTqoJSB8frQKbnC",
+    "collapseButtonIcon": "nHeUNlsOGyG1JTdaaX2K",
+    "sortBoxLabel": "o_Wm8reibRbN0ilMjh0O",
+    "emptyState": "K41BMz4KxLayHTLg4MsK",
+    "emptyStateActions": "pa9ixXpnKgYZNGXpsYnh",
+    "emptyStateActionsRow": "EEgg3XoeYMaLsMUjCIUX",
+    "emptyStateContent": "TQz6Tr3ZnvDt6ZvPx_Ll",
+    "emptyStateMessage": "cukvyfHRy1XZR2lWXR3A",
+    "emptyStateAction": "cJCl9PnZ5yK3wlUJGk0a",
+    "card": "EkYuwle_0deQmPJjL9e5",
+    "cardContent": "EnqsYPdRVTxfGHF4rvGg",
+    "cardText": "KMEydVOUlpcKhOYgyPgE",
+    "filterHeader": "PIo3w_dvh9Qy_Sjd89_C",
+    "filterHeaderContent": "m0h_eRXrgMKGUZ8Qnfkr",
+    "filterHeaderText": "m0X7pOVXBBgl_Wg71_DW",
+    "filterChip": "wb_884cW423KybtXdtjE",
+    "filterChipContent": "mtcoPsHo3H4N4_8m1la5",
+    "filterChipList": "JsVrUcqht06p7chdUNUO",
+    "filterChipRow": "MJ7nOxvwnESJMt8xUw3P",
+    "dragHandle": "QT8_0nHllNREtGCFLPlQ",
+    "folderIndent": "jUXcSDgdGuuE7DxMRdzt",
+    "filterDialog": "Pv7iPbhUaxUaD6vs6y5a",
+    "filterDialogHeader": "N5MkFJjmnm7eZtX4um7g",
+    "filterDialogFilters": "dkz7DAbAGF0d7kKnCJFH",
+    "filterDialogFiltersContent": "wgtupNgAdS7vhTS2aF5w",
+    "filterDialogSelected": "Ft36YPR1lXFmnL4mDPp3",
+    "filterDialogSelectedLabel": "SvNdlCPBlIUFR3c69PSC",
+    "filterDialogBodyHeader": "onnPcI7Dtv7VKB4Dyucb",
+    "filterDialogBody": "TGpXEYKIYd168C0NT3km",
+    "filterDialogFooter": "cYo4kbqFmaF16cJlz1WA",
+    "filterDialogError": "lLYjvwGIWWrHuEo_ioPb",
+    "filterPopover": "nRv7dFRbrYQ064HhILc0",
+    "filterPopoverContent": "QwhTQ0zv7B1avELz7rAX",
+    "filterPopoverHeader": "f1FeIji5hku8bAhRoHig",
+    "filterPopoverList": "BsuCEMHjP8OA0vRxN1UQ",
+    "filterPopoverOverlay": "_VxItflsfAket9qLSmIw",
+    "filterPopoverHidden": "goQWNNwD5Qn5FPYw6bmh",
+    "listHeader": "Yqfut8Aw1vohHPWNRsWy",
+    "listHeaderContent": "kwkP4fTtjx0huJ1620tO",
+    "listHeaderRow": "FmKJWwZAE3hskdmEk_qu",
+    "listHeaderRowGrid": "g17mZo3hN5ItSnNz4xGg",
+    "listHeaderImage": "l91tsmuqbDI0vVHai6cL",
+    "listHeaderDisabled": "r0iYJkplatcKtS3eI9BA",
+    "rowPlayButton": "WAc4pJu2EshSMM7cQK9c",
+    "folderDropIndicator": "NGOVaV5GnV36lAvBQzG4",
+    "rowBadge": "AYsj7QTQZIee2fvqtU1d",
+    "rowImageSmall": "AyQuHx4nhILLZ2tOcDiA",
+    "collapseButtonIconExpanded": "Q6uts0_TYrH_4L1Hz7fc",
+    "headerOverlay": "x8V6yaC91n27Micf8MIU",
+    "folderRowExpanded": "__HqKfOPfvgS_PYHvr6d",
+    "folderRow": "tB_EeYSB0K0uF7DXEVUA",
+    "rowIcon": "LMydaOLQyp7oiwrqjR7Z",
+    "contextMenu": "w3ZKsZqmWIEYbad3RN9N",
+    "rowActionHover": "dAWxpfkvjpKoMdq6flWQ",
+    "rowTitleContainer": "jLpMkQw4xchlySM5RqRw",
+    "rowTitle": "tHbOdu3Dk8vHyXbcN6Re",
+    "rowSubtitle": "sGEEM68Puwe9fXjBR8Dd",
+    "rowTrailing": "GkAS5WBiWRNp0XKVy9SV",
+    "rowTransition": "JsZGqcJea1vVN4O1hxSw",
+    "rowIndent": "m2XgLwI9glIg6pSdtsrq"
+  },
+  "bigCard": {
+    "base": "iz0YLr43jlOJoSEPGWrX",
+    "background": "ldBWjYnPiKDAyMuwLD4A",
+    "imageContainer": "j2NrQiapl9sqkZsRbWwJ",
+    "image": "FMizGOTjoL6RGUK9FesK",
+    "header": "mAlkpYiJfp10LHCZ4UDY",
+    "headerImage": "Q0A4bNPJKygER2gLosHs",
+    "headerContent": "ITNYG95U2jqQPxnIzglj",
+    "titleLink": "vVk6hU4Aew9JjxqgFK33",
+    "title": "zEAQgXdLgeDaTvM7KegV",
+    "subtitle": "rDAfpbluAZ6uTBsADB84",
+    "owner": "bTruXaeZWRXGCRY2kmpq",
+    "tagIcon": "abC7KEObHqCm1WNcCyWc",
+    "tag": "bwJUKNCKqo5G4UdgsjqP",
+    "tagHover": "SEW2opwLDtCJHK7_TeJf",
+    "footer": "qdgO7Lb96DyCWb7tJduP",
+    "footerText": "czirGVRVtnZWGWPpbILj",
+    "footerDescription": "qT8IsOJjaw_xWYRQwaMV",
+    "footerTextTruncated": "k5nPfZPmd2WNAczE4v0H",
+    "footerTextExpanded": "x8vR5X4p0NVKRK4owkYK",
+    "showMoreButton": "RiRLm7Mr_zl_0B8vwVFz",
+    "actions": "wzbWq0o84X_jKYeUI1J3",
+    "actionsPrimary": "XbTuwBAZkuTfQGJgCoa6",
+    "actionsSecondary": "FFQfM2Lrz2glL7Gw0lme",
+    "playButton": "NJnIrydS4jyKk2UaGtpZ",
+    "backgroundGradient": "C7cZi_r4kXJXHQfCIkc0",
+    "backgroundGradientOverlay": "au3m86XLSnE_qCxesM2W",
+    "backgroundGradientDirection": "abaOKiBFYzK4MTa3XHD9",
+    "backgroundGradientStart": "VQnzdNl0IS5KgfsKHo7T",
+    "backgroundGradientEnd": "VB4NziSV5My4AGMPLN55",
+    "recsplanationHeader": "aa2nX2VkJ1ca8U_jrTF9",
+    "recsplanationLabel": "LfMeJoUktW4XMM9l_r7E",
+    "recsplanation": "ZC5w_nrSf0fje2W_J7hA",
+    "recsplanationCard": "vM_aAVOOPNf7b7qHyFxl",
+    "recsplanationContent": "TGunFtGt2dbW0SdDfF4T",
+    "shelf": "y2yDWII_C5vXowLTpsuq",
+    "carousel": "EzRp_yYcJvHe3FpsWXMx",
+    "skeleton": "mrPZR0lQ5SrrJLR6rmBl",
+    "skeletonOverlay": "sgs6OJy8ejQMslOYPQHl"
+  },
+  "bigCardPreview": {
+    "button": "D8uRyOobEAEuRXg_R43p",
+    "buttonLabel": "od3kE5tzGvm0FEjlx4Eq",
+    "buttonActive": "xOZ4U9AGmQGw9qw_y9uK",
+    "buttonListening": "QQlZ9NVvQXmEdumzNa9L",
+    "buttonText": "L7n2XVfzztV2eiFRT7wp",
+    "playing": "rLHg8BvwGgK3KGto4FEY",
+    "continuePlaying": "wW_fEI_FAICXxgQiU4Es",
+    "videoContainer": "xehMikxG5bcSbte_mgzw",
+    "videoImage": "UwoONuyGsByNtrlk5z7g",
+    "videoActive": "Zw8rE7lh15q85LhUPgIQ",
+    "status": "ZktgtTnbxRLefXbWsjBF",
+    "videoOverlay": "mtmStEAWMOT3sp5KNNqs",
+    "statusBottom": "PxICDjgS7e2cXgG9rdoQ",
+    "transcript": "Rk7hjr6LsJqpTTAooDAq",
+    "transcriptWordActive": "DBQQph9bBdKGg5JnlmUO",
+    "transcriptWord": "gz0kOvRIICRkE7bAJdfI",
+    "artworkHover": "qqVQGSExQFcEmaDq2ybi",
+    "artwork": "YFmgom0ty4vwe_dZwAmh",
+    "artworkExpanded": "P05NgEKKHsVdtqUXQaKb",
+    "artistImage": "sJJyB7gMd1GRO_Sc8aBW",
+    "transcriptContainer": "hIAe6Lkpm7yozqJKOyD0",
+    "loading": "zD4qOOI1dh7u6pscqPhE"
+  },
+  "homeDsaMessage": {
+    "banner": "GWUuXm8cu5Hrfm6dEte3",
+    "content": "hhkfmspFYRqQeJLI5XUH"
+  },
+  "onboardingChecklistCard": {
+    "overlay": "I7zmD4NK1lTwaKrYnYiH",
+    "base": "M2VS808cH76ZUiyK75SQ",
+    "gradient": "sJ5TrenOGRGvTY609ev0",
+    "closeButton": "_HGdgADwvZsZ84kkceGV",
+    "content": "_tBOccL0YSYGvjGxDx0G",
+    "title": "o5Ts61KzlEG0GtTWmWeZ",
+    "description": "PEbAG6UB50PGNhCLpHHa",
+    "cardDark": "SH7hG0ILfm3AYV4kKa6v",
+    "gradientLight": "MeVM_ZeRuY1whid0LXLe",
+    "grid": "ShB3qNye4DA8hgtQlMEm",
+    "text": "AHZaRkL7Dlce8waWLT4j",
+    "cardTitle": "eH8Hm5jNYZfg_hNgxo0w",
+    "actions": "w5d4EvHOv_TcbnjjhBFX",
+    "actionText": "lDh_7MukyztcMeMwBWk2",
+    "imageContainer": "Lslr0_abj79nG76grbgr",
+    "image": "eibLjlz25AlaS_ZrvhwC"
+  },
+  "onboardingChecklistShelf": {
+    "carousel": "Lym0BEiVdfBSFXXwpmfg",
+    "section": "VXFHRoFqNOx5dNu4aWzK",
+    "base": "ycB7IQtWxiABRYSRVxp5"
+  },
+  "languageSelection": {
+    "overlay": "coJE9SX5_rdnnDAU41NL",
+    "dialog": "cobNIk_FL0PrvJKue9fH",
+    "container": "yAEzNlUOQRWY9ZSzbPBl",
+    "header": "vFWGW39Ehk_ZheoCrwH4",
+    "closeButton": "lpTUQD7lGXow2qMepZMf",
+    "list": "MKBO3d94lm6nBKIhw6cw",
+    "option": "VnQCh4Mb9n0oDbxDpEDb"
+  },
+  "countrySelection": {
+    "overlay": "Ee6JpQN4xyY5QxkvbLv0",
+    "dialog": "MheKeZY8Ku79Y27pwsZD",
+    "closeButton": "ZFdzsemqLsDo4ptFo7DT",
+    "content": "n0Q1yOwbSX3QQ7VmxomW",
+    "header": "eBMasIZmxMu6x3Dqk2rE",
+    "list": "BvYRI0WFCn3LhurvyYJg",
+    "option": "QX1VaoqhqAsVEYqatXZ8"
+  },
+  "panelHeader": {
+    "base": "SXRxI_I0h6US43_Nf59I",
+    "actions": "peLxIHMXOQ6CXzBCX8kP",
+    "actionsContent": "KrI_NDSdpJVCxLhL6Ufh",
+    "closeButton": "iY6eVxe8xocHv7IiLzwn"
+  },
+  "metadata": {
+    "base": "ZNNy6EI6aw_7UAMQf1kJ",
+    "separator": "jOo4G7sHqOMcItlLl6k7"
+  },
+  "stackedImages": {
+    "base": "KtlIsInJKeC1G8dba6Fj",
+    "container": "QfgO_98VEc2TZ0Yrt2GM",
+    "withParentEntity": "kfa_DZH9vvHeoQ1qQftv",
+    "withThreeImages": "eZHA2An4LxFoRu3VgRWC",
+    "layer": "jZV9JVx0kL2l1T4llQV8",
+    "layerThird": "i07H9yk_I8exou3B4ahu",
+    "layerSecond": "BNplZfNKl3Z3PNuZ08ev",
+    "layerFirst": "iOY5BiqjBkoDw7KJR8hA",
+    "parentEntityImage": "C6rjZ9exSW1JVyBTZ4Tp"
+  },
+  "videoPreview": {
+    "container": "Gdt2TBLwHbW1dr8bDX41"
+  },
+  "subtitle": {
+    "base": "qdWpIQihhWd0OC84QoJC"
+  },
+  "episodeBadge": {
+    "indicator": "pGMgs5Z0d5PGRxXVjR0x"
+  },
+  "adFormats": {
+    "rewardTitle": "mFtiCBZ8CC7MoLGk_hyJ"
+  },
+  "adSponsorshipLabel": {
+    "icon": "LsdP6gorlQfOxzRnfIXu"
   }
 }

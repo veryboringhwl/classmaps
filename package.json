@@ -1,0 +1,14 @@
+{
+  "name": "classmaps",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "bun run scripts/sync.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  },
+  "packageManager": "bun@1.4.4"
+}
